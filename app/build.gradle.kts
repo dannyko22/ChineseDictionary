@@ -44,6 +44,7 @@ android {
 
     buildTypes {
         debug {
+            manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
             // Use Google's official test Ad Unit IDs in debug builds to avoid AdMob policy issues
             resValue("string", "banner_ad_unit_id", "ca-app-pub-3940256099942544/6300978111")
             resValue("string", "admob_interstitial_id", "ca-app-pub-3940256099942544/1033173712")
@@ -58,9 +59,19 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            // Production Ad Unit IDs preserved from the original app
-            resValue("string", "banner_ad_unit_id", "ca-app-pub-6778581968244410/5713393281")
-            resValue("string", "admob_interstitial_id", "ca-app-pub-6778581968244410/4780393284")
+            // Loaded from local gitignored keystore.properties (falls back to Google sample test IDs)
+            manifestPlaceholders["admobAppId"] = keystoreProperties["admobAppId"]
+                ?: "ca-app-pub-3940256099942544~3347511713"
+            resValue(
+                "string",
+                "banner_ad_unit_id",
+                keystoreProperties["admobBannerId"] ?: "ca-app-pub-3940256099942544/6300978111"
+            )
+            resValue(
+                "string",
+                "admob_interstitial_id",
+                keystoreProperties["admobInterstitialId"] ?: "ca-app-pub-3940256099942544/1033173712"
+            )
         }
     }
 

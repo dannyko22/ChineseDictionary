@@ -4,6 +4,8 @@
 /keystore.properties
 *.jks
 *.keystore
+*.apk
+*.aab
 /pepk.jar
 /encryption_public_key.pem
 /output.zip
