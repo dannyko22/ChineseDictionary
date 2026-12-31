@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <string name="app_name">Chinese Dictionary</string>
-    <string name="action_settings">About Me</string>
-    <string name="title_activity_about_me">About Me</string>
-    <string name="title_activity_dictionary_item">Dictionary Item</string>
-    <string name="hello_world">Hello world!</string>
-    <string name="banner_ad_unit_id">ca-app-pub-6778581968244410/5713393281</string>
-    <string name="admob_interstitial_id">ca-app-pub-6778581968244410/4780393284</string>
-
-    <!--<string name="banner_ad_unit_id">ca-app-pub-3940256099942544/6300978111</string>-->
-    <!--<string name="admob_interstitial_id">ca-app-pub-3940256099942544/1033173712</string>-->
-
+    <string name="search_hint">Search 漢字 / 汉字 / English / Pinyin / Yale</string>
+    <string name="about_title">About</string>
+    <string name="rate_app">Rate App</string>
+    <string name="contact_email">danny.ko@gmail.com</string>
 </resources>
